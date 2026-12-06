@@ -20,6 +20,7 @@ I focus on turning raw, messy datasets into clean data models, clear visualizati
 |---|---|---|
 | **[Bunn & Brew E-Commerce Analytics](https://github.com/Mahmoud-Abdelhafez1/bunn-brew-ecommerce-analytics)** | End-to-end 9-step data cleaning (`4,000` → `3,870` orders), SQL Server DDL/Views, and 3 executive dashboards | Python, Pandas, SQL Server, Matplotlib, Seaborn |
 | **[Central Superstore SQL Analytics](https://github.com/Mahmoud-Abdelhafez1/sql-server-superstore-analytics)** | SQL Server Star Schema data warehouse, T-SQL analytics, and `pyodbc` executive dashboard | SQL Server (T-SQL), Star Schema, Python, Matplotlib |
+| **[Superstore Sales & Profit Dashboard](https://github.com/Mahmoud-Abdelhafez1/power-bi-superstore-sales-dashboard)** | 6-page Power BI Star Schema dashboard (`$2.3M` sales, dynamic DAX KPIs, discount & return analysis) | Power BI, DAX, Power Query, Star Schema |
 | **[NYC Taxi / Uber Trip Analysis](https://github.com/Mahmoud-Abdelhafez1/nyc-taxi-uber-trip-analysis)** | Cleaning & EDA on `100,000` trip records (`98,315` valid), fare drivers, payment & rate-code analysis | Python, Pandas, Matplotlib, Seaborn |
 | **[Superstore Sales Analysis](https://github.com/Mahmoud-Abdelhafez1/superstore-sales-analysis)** | Exploratory sales & profitability analysis on retail orders | Python, Jupyter Notebook |
 | **[Personal Portfolio Website](https://github.com/Mahmoud-Abdelhafez1/mahmoud-portfolio)** | Responsive web portfolio | HTML, CSS, JavaScript |
