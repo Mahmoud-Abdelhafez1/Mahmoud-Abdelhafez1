@@ -18,6 +18,7 @@ I turn raw, messy datasets into clean relational models, exploratory analyses, a
 
 - **Education:** Second-year B.Sc. student, Faculty of Computers and Artificial Intelligence, Al-Azhar University, Egypt (2025–2029, Data Science Track)
 - **Training:** Digital Egypt Pioneers Initiative (DEPI) — Data Analytics Track
+- **Verified Certificates:** [IBM SkillsBuild Data Fundamentals](https://www.credly.com/badges/bcc869a2-7e51-47c5-81b5-dc4fd5d34ab6) · [Google AI Professional Certificate](https://coursera.org/verify/professional-cert/FKQD4D3Y772G) · DataCamp Intermediate &amp; Intro to Python · Oracle AI for You
 - **Core Workflow:** Data Auditing & Cleaning &rarr; Relational / Star Schema Modeling &rarr; Exploratory & KPI Analysis &rarr; Business Intelligence Dashboards
 - **Open To:** Data Analyst Internships, Junior Data Analyst roles, and freelance data cleaning & BI projects
 
